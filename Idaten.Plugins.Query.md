@@ -45,3 +45,13 @@ From the current position in the sequence, take up to `n` elements.
 ```js
 let fivePatients = store.query.take(5);
 ```
+
+---
+
+`skip(n) => Query`
+
+From the current position in the sequence, skip (ignore) up to `n` elements.
+
+```js
+let pageOfPatients = store.query.skip(page * pageSize).take(pageSize);
+```
