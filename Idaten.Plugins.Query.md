@@ -18,6 +18,16 @@ let patientsWithPrescriptions = store.query.filter(p => p.prescriptions.length !
 
 ---
 
+`.find(predicate) => Object?`
+
+Iterates over the sequence until the `predicate` returns `true`, returning the element. If `predicate` never returns `true` result will be `null`.
+
+```js
+let patient = store.query.filter(p => p.country === 'Australia').find(p => p.age > 18);
+```
+
+---
+
 `.map(transformer) => Query`
 
 Transforms all elements in the sequence.
