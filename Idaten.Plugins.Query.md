@@ -1,0 +1,1 @@
+This plugin provides functions to query the store.
