@@ -16,4 +16,4 @@ This member is called once objects selected for save have been saved.
 
 * `kvtSequence` is an `Array<KVT>`, items that were saved into the store
 
-where `KVT` is Array<Idaten.Key, Object>
+where `KVT` is `Array<Idaten.Key, Object>`
