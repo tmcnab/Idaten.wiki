@@ -2,7 +2,7 @@ This plugin provides functions to query the store. It is part of the core `idate
 
 * a **predicate** is a `Function` which accepts an `Object` and returns a `Boolean`
 * a **transformer** is a `Function` which accepts an `Object` and returns an `Object`
-* **n** refers to an integer value, generally positive
+* **n** refers to an integer value, generally positive non-zero
 
 The examples below refer to a fictional store which contains patient data.
 
