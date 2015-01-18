@@ -1,6 +1,8 @@
 Welcome to the Idaten wiki!
 
 
-**APIs**
+**Core**
+* [[Idaten.Plugin]]
 
+**Plugins**
 * [[Idaten.Plugins.Query]]
